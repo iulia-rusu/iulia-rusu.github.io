@@ -8,7 +8,7 @@
 ::: {.pub-text}
 [Hyperbolic Inverse Reinforcement Learning]{.pub-title}\
 **Rusu, I.**, Praturu, A., Gepshtein, S., & Sharpee, T. O.\
-*arXiv:2610.42104*, 2026\
+*International Conference on Learning Representations (ICLR)*, 2027\
 [arXiv](https://arxiv.org/abs/2610.42104){.pill}
 :::
 :::

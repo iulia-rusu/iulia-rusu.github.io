@@ -6,7 +6,8 @@ project:
     - "!posts/beginners_guide_hyperbolic/"   # post hidden until it is ready to share
   resources:
     - CNAME
-    - cv.pdf
+    - resume.pdf
+    - cv.pdf   # old address; kept as a copy of resume.pdf so existing links still work
     - papers/hyperbolic-irl.pdf   # linked from a proposal; keep this address working
 
 website:
@@ -24,7 +25,7 @@ website:
       #   text: Projects
       - href: about.qmd
         text: About
-      - href: cv.pdf
+      - href: resume.pdf
         text: CV
 
     right:
